@@ -49,12 +49,6 @@
 * Отображение статуса операций с иконками (SVG).
 
 
-<p align="center">
-  <img src="Doc/AppScr_01.png" alt="Интерфейс приложения"  width="500"> 
-  <img src="Doc/AppScr_02.png" alt="Интерфейс приложения"  width="500"> 
-</p>
-
-
 ## Контакты
 
 Автор: Vit Vatkov  
